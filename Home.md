@@ -1,31 +1,30 @@
 # How to create a new FARO plugin
 
-This document describes the information to integrate a plug-in with FARO core project.  In order to do so, both plain text and language have to be provided.
+This document describes the information to integrate a new plugin into FARO core project. In order to do so, both plain text and language have to be provided.
 
-All plug-ins are expected to output a set of configurable entities. There are already several default entities and they can be extended if necessary. (For further details, please, check conf/commons.yml file).
+All plugins are expected to be included in a set of configurable entities. There are already several default entities and they can be extended if necessary. (For further details, please, check `conf/commons.yml` file).
 
-Next, a plugin template can be found here **[ZIP PLUGIN]**. It is recommended to follow this template to integrate plug-ins since it would allow to benefit from all available detectors and other utilities.
-
+Next, a plugin template can be found [here](https://github.com/ElevenPaths/FARO/releases/download/v3.0.0/plugin_template.zip). It is recommended to follow this template to integrate plug-ins since it would allow yopu to benefit from all available detectors and other utilities.
 
 ## Plugin template folder structure
 
-A folder containing the name of the plug-in is required by the plug-in orchestrator to discover it. It may contain these files:
+A folder containing the name of the plugin is required by the plugin orchestrator to discover it. It may contain these files:
 
-*  **context.txt:** this file may contain a word list context for each language (these words help confirm and strengthen the detected entities).
+*  **context.txt:** this file may contain a word list context for each language (these words help us confirm and strengthen the confidence in the detection of sensitive information).
 *  **context-left.txt:** a context applied only to those words placed on the left side of the detected entities.
 *  **context-right.txt:** a context applied only to those words placed on the right side of the detected entities.
-*  **context.yaml:** config file for contexts. It includes both left and right span in characters to search for context words.
-*  **entrypoint.py:** defines the plug-in entrypoint interface. This interface must be implemented to allow for plug-in discovery.
+*  **context.yaml:** config file for context. It includes both left and right span in characters to search for context words.
+*  **entrypoint.py:** defines the plugin entrypoint interface. This interface must be implemented to allow for plugin discovery.
 *  **pattern.py:** defines regular expressions (both lax and strict) as well as any possible validation method.
 * ***<lang_dir>***: additional languages would require a lang directory which includes its own pattern structure (mimicking this folder structure). This directory should be named according to [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) 
-*  **test:** this folder should contain all unit test required to validate a plug-in.
+*  **test:** this folder should contain all unit test required to validate a plugin.
 
 
-## How to create a plug-in
+## How to create a plugin
 
-Next, let's see how to create a plug-in using a bitcoin address detector plug-in (it can be found at plugins/address_bitcoin). This plug-in has followed the utils/pattern_template described before.
+Next, let's see how to create a plugin using a bitcoin address detector plugin (it can be found at plugins/address_bitcoin). This plugin has followed the template described before.
 
-Several requirements have to be met in order to successfully integrate a plug-in in FARO. These requirements will be highlighted next using the bitcoin example.  
+Several requirements have to be met in order to successfully integrate a plugin in FARO. These requirements will be highlighted in the following sections using the bitcoin example.  
 
 ---
 ### File entrypoint.py 
