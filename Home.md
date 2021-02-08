@@ -22,7 +22,7 @@ A folder containing the name of the plugin is required by the plugin orchestrato
 
 ## How to create a plugin
 
-Next, let's see how to create a plugin using a bitcoin address detector plugin (it can be found at plugins/address_bitcoin). This plugin has followed the template described before.
+Next, to understand how to create a plugin we will use as an examplehow to detect a bitcoin wallet and walk you through all the needed steps. You can see the finished example [here](https://github.com/ElevenPaths/FARO/tree/master/plugins/address_bitcoin). We have used the already mentioned [template](https://github.com/ElevenPaths/FARO/releases/download/v3.0.0/plugin_template.zip) to jumpstart its construction.
 
 Several requirements have to be met in order to successfully integrate a plugin in FARO. These requirements will be highlighted in the following sections using the bitcoin example.  
 
