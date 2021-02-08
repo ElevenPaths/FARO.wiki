@@ -89,7 +89,7 @@ In the example, we use the **validate_dict** object since the plugin uses a vali
 ---        
 ### File pattern.py
 
-In this file the regular expressions and validation are defined. It is necessary that there is at least one regular expression, strict or lax.
+This is where regular expressions and validation are defined. It is necessary that there is at least one regular expression, strict or lax.
 
 ```python
 from stdnum.bitcoin import is_valid
@@ -120,19 +120,19 @@ A regular expression is made up of two parts. The regular expression and the nam
 <STRICT/LAX>_REG_<entity>_<regex_version>
 ```
 
-(Internally this allows to know with which regular expression each entity was detected). The naming convention allows versioning of regular expressions to detect modifications or enhancements.
+(Internally this allows us to know which regular expression has matched which entity). The naming convention allows versioning of regular expressions to add improvements or fix problems.
 
-The validation function receives a discovered entity and should return a boolean (True or False). 
+The validation function receives a discovered entity and should return a boolean (`True` or `False`). 
 
-For validation, the **stdnum** package (available in FARO) is used, specifically the **bitcoin** module, **is_valid** function.
+For validation, the **stdnum** package (available in FARO as a dependency) is used, specifically the **bitcoin** module, **is_valid** function.
 
-The [stdnum](https://pypi.org/project/python-stdnum/) module allows you to parse, validate and reformat standard numbers and codes in different formats. Contains a large collection of number formats. It has a very complete list of validation mechanisms, so its use is recommended.
+The [stdnum](https://pypi.org/project/python-stdnum/) module allows you to parse, validate and reformat standard numbers and codes in different formats. Contains a large collection of number formats. It has a very complete list of validation mechanisms, so its use is recommended when possible.
 
 ---
 ### The context
 Context is an important part of lax regular expressions, especially when there is no validation function.
 
-Lax regular expressions can be lax and generate many false positives. Context is a dictionary of words that are searched before or after the detected entity and helps reduce the number of false positives.
+Lax regular expressions can lead to many false positives. Context is a dictionary of words that are searched before, after or in both sides of the detected entity and helps reduce the number of false positives.
 
 The phone plugin is a good example. It only uses lax regex and has no validation function.
 
