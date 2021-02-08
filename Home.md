@@ -10,14 +10,14 @@ Next, a plugin template can be found [here](https://github.com/ElevenPaths/FARO/
 
 A folder containing the name of the plugin is required by the plugin orchestrator to discover it. It may contain these files:
 
+*  **entrypoint.py:** defines the plugin entrypoint interface. This interface must be implemented to allow for plugin discovery.
+*  **pattern.py:** defines regular expressions (both lax and strict) as well as any possible validation method.
 *  **context.txt:** this file may contain a word list context for each language (these words help us confirm and strengthen the confidence in the detection of sensitive information).
 *  **context-left.txt:** a context applied only to those words placed on the left side of the detected entities.
 *  **context-right.txt:** a context applied only to those words placed on the right side of the detected entities.
 *  **context.yaml:** config file for context. It includes both left and right span in characters to search for context words.
-*  **entrypoint.py:** defines the plugin entrypoint interface. This interface must be implemented to allow for plugin discovery.
-*  **pattern.py:** defines regular expressions (both lax and strict) as well as any possible validation method.
 * ***<lang_dir>***: additional languages would require a lang directory which includes its own pattern structure (mimicking this folder structure). This directory should be named according to [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) 
-*  **test:** this folder should contain all unit test required to validate a plugin.
+*  **test:** this folder should contain all unit tests required to validate a plugin.
 
 
 ## How to create a plugin
