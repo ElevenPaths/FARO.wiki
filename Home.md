@@ -208,8 +208,8 @@ if __name__ == '__main__':
 
 The constant **GROUND_TRUTH_RESULT** is used to record the expected results.
 
-The constant **FILE_NAME is assigned** the name of the document to be analyzed.
+**FILE_NAME** contains the name of the document to be analyzed.
 
 
-Within the test class, each of the test functions is defined. It is recommended to check the unit tests in the ***test/*** directory.
+Within the test class, each of the test functions is defined. It is recommended to check [FARO unit tests](https://github.com/ElevenPaths/FARO/tree/master/test) for inspiration if needed.
 
