@@ -29,7 +29,7 @@ Several requirements have to be met in order to successfully integrate a plugin 
 ---
 ### File entrypoint.py 
 
-The entrypoint.py is mandatory for successful integration because the FARO orchestrator will instantiate it and call both its constructor and method run. 
+The implementation of `entrypoint.py` is required for successful integration because the FARO orchestrator will instantiate it and call both its constructor and `run` method. 
 
 The example bellow shows the constructor. The constructor sets both language and text to make plugins operate.
 Besides that, the run method must be implemented in order to allow the orchestrator to run it.
