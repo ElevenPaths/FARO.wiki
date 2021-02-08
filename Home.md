@@ -151,15 +151,15 @@ The context word would be **phone**.
 ---
 ### Language dependence (language pattern)
 
-If a plugin has a language dependency. That is, regular expressions are only valid for a certain language or country, you need to create a new directory for that language.
+If a plugin has a language dependency. That is, regular expressions are only valid for a certain language or country, you need to create a new folder for that language.
 
-The name of this directory must be the language nomenclature (ISO 639-1). For example, *es*, *pt*, *en*, etc.
+The name of this folder must follow the language nomenclature (ISO 639-1). For example, *es*, *pt*, *en*, etc.
 
-A good example would be the phone plugin (plugins / phone), so it is recommended to review it.
+An example would be the [phone plugin](https://github.com/ElevenPaths/FARO/tree/master/plugins/phone), so please check it out.
 
-In each of the language directories their corresponding lax regular expressions, on his own **pattern.py**,  and their contexts are applied.
+In each of the language folders their corresponding lax regular expressions, on his own **pattern.py**,  and their contexts are applied.
 
-Remember that for language dependencies to be used, the variable "is_lang_dependent" in the Entrypoint file must be true.
+**Remember that for language dependencies to be used, the variable `is_lang_dependent` in the `entrypoint.py` file must be `True`.**
 
 ---
 ### Test
