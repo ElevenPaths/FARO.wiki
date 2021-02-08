@@ -4,7 +4,7 @@ This document describes the information to integrate a new plugin into FARO core
 
 All plugins are expected to be included in a set of configurable entities. There are already several default entities and they can be extended if necessary. (For further details, please, check `conf/commons.yml` file).
 
-Next, a plugin template can be found [here](https://github.com/ElevenPaths/FARO/releases/download/v3.0.0/plugin_template.zip). It is recommended to follow this template to integrate plugins since it would allow yopu to benefit from all available detectors and other utilities.
+Next, a plugin template can be found [here](https://github.com/ElevenPaths/FARO/releases/download/v3.0.0/plugin_template.zip). It is recommended to follow this template to integrate plugins since it would allow you to benefit from all available detectors and other utilities.
 
 ## Plugin template folder structure
 
